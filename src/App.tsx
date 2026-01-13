@@ -20,9 +20,9 @@ import {
   Sparkles,
   BookMarked
 } from 'lucide-react';
-import { db } from './store/db';
-import { ScraperService } from './services/geminiService';
-import { Navigation, Category, Product, ProductDetail, Review, ScrapeStatus, ViewHistory } from './types';
+import { db } from '../store/db';
+import { ScraperService } from '../services/geminiService';
+import { Navigation, Category, Product, ProductDetail, Review, ScrapeStatus, ViewHistory } from '../types';
 
 const scraper = new ScraperService();
 
