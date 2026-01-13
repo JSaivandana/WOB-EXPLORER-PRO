@@ -1,0 +1,8 @@
+{
+  "name": "WOB Explorer Pro",
+  "description": "A production-grade product exploration platform for World of Books featuring on-demand scraping simulations, hierarchical navigation, and rich product insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
